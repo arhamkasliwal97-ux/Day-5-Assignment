@@ -1,0 +1,13 @@
+DAY 5 - START HERE
+One-click practicals: 01_Run_Practice_Questions.bat
+One-click mini project: 02_Run_Mini_Project.bat
+
+Before running either:
+1. Copy your existing mysql-connector-j-26.1.0.jar into BOTH Practice Questions\lib and Mini Project\lib.
+2. Run the corresponding database\setup.sql in MySQL Workbench using internship_db.
+3. Double-click the launcher.
+
+The SQL setup modifies the existing internship_db.students table. Back up important data first.
+The requested MySQL password is embedded in DBConnection.java. Do not push this ZIP to a PUBLIC
+GitHub repository while it contains the password. Keep the repository private or remove credentials
+and use an environment variable before public sharing.
